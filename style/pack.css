@@ -1,0 +1,78 @@
+.listg {
+    display: inline-block;
+    margin: 0px auto 35px;
+    border: 4px solid rgb(40, 18, 110);
+    border-radius: 20px;
+    width: 150px;
+    height: 70px;
+}
+.listg:hover {
+    background-color: rgb(42, 42, 42);
+}
+
+.spn {
+    margin-top: 1px;
+    font-size: 20px;
+    color: rgb(7, 95, 52);
+}
+
+.cnlst {float: center;}
+
+.newl {
+    width: 200px;
+    height: 30px;
+    border: 2px solid white;
+    border-radius: 50px;
+    background-color: rgb(33,33,33);
+    color: green;
+    font-size: 20px;
+}
+
+.inputnew {
+    width: 200px;
+    height: 30px;
+    border: 2px solid white;
+    border-radius: 50px;
+    background-color: rgb(33,33,33);
+    color: green;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.addnew {
+    margin-top: 10px;
+    border: 5px solid rgb(40, 18, 110);
+    border-radius: 50px;
+    width: 80px;
+    height: 30px;
+    background-color: rgb(33,33,33);
+    color: rgb(7, 95, 52);
+    font-size: 15px;
+}
+
+.lamp {
+    float: left;
+    margin-left: 10px;
+    color: rgb(7,95,52);
+    font-size: 70px;
+    margin-top: 1px;
+}
+.fan {
+    float: left;
+    margin-left: 10px;
+    color: rgb(7,95,52);
+    width: 60px; 
+    height: 60px; 
+    margin-top: 5px
+}
+.temp {
+    float: left;
+    margin-left: 10px;
+    color: rgb(7,95,52);
+    width: 70px; 
+    height: 60px; 
+    margin-top: 5px;
+}
+
+
+
